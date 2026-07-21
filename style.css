@@ -1,0 +1,173 @@
+:root {
+    --brand-primary: #6366f1;
+    --brand-hover: #4f46e5;
+    --bg-main: #f1f5f9;
+    --card-bg: #ffffff;
+    --text-dark: #0f172a;
+    --text-light: #475569;
+    --border-color: #cbd5e1;
+    --accent-green: #10b981;
+    --accent-red: #ef4444;
+}
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: var(--bg-main);
+    color: var(--text-dark);
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    min-height: 100vh;
+    padding: 3rem 1rem;
+}
+
+
+.dashboard-wrapper {
+    width: 100%;
+    max-width: 650px;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.main-header {
+    text-align: center;
+    margin-bottom: 0.5rem;
+}
+
+.main-header h1 {
+    font-size: 2.5rem;
+    font-weight: 800;
+    color: var(--brand-primary);
+    letter-spacing: -0.025em;
+    margin-bottom: 0.5rem;
+}
+
+.main-header p {
+    color: var(--text-light);
+    font-size: 1.1rem;
+}
+
+.card-widget {
+    background: var(--card-bg);
+    padding: 2rem;
+    border-radius: 16px;
+    border: 1px solid rgba(226, 232, 240, 0.8);
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.05);
+}
+.hide-form {
+    display: none;
+}
+
+.card-widget h2, .card-widget h3 {
+    font-size: 1.35rem;
+    font-weight: 700;
+    margin-bottom: 1.25rem;
+}
+
+
+.input-wrapper {
+    margin-bottom: 1.5rem;
+}
+
+.input-wrapper label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+    font-size: 0.875rem;
+    color: var(--text-dark);
+}
+
+.input-wrapper input {
+    width: 100%;
+    padding: 0.85rem 1rem;
+    border: 2px solid var(--border-color);
+    border-radius: 10px;
+    font-size: 1rem;
+    transition: all 0.2s ease;
+    outline: none;
+}
+
+.input-wrapper input:focus {
+    border-color: var(--brand-primary);
+    box-shadow: 0 0 0 4px rgba(99, 102, 241, 0.15);
+}
+
+#saveProfileBtn {
+    width: 100%;
+    background-color: var(--brand-primary);
+    color: white;
+    padding: 1rem;
+    border: none;
+    border-radius: 10px;
+    font-size: 1rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background-color 0.2s ease, transform 0.1s ease;
+}
+
+#saveProfileBtn:hover {
+    background-color: var(--brand-hover);
+}
+
+#saveProfileBtn:active {
+    transform: scale(0.99);
+}
+
+
+#dashboardResults {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+
+#dynamicGreeting {
+    color: var(--brand-primary);
+    font-size: 1.75rem;
+    margin-bottom: 0;
+}
+
+
+.quote-item {
+    background: var(--bg-main);
+    padding: 1rem;
+    margin-top: 0.75rem;
+    border-radius: 8px;
+    border-left: 5px solid var(--brand-primary);
+    font-style: italic;
+    color: var(--text-light);
+}
+
+
+.hidden-element {
+    display: none;
+}
+
+
+.access-approved {
+    border-left: 6px solid var(--accent-green);
+    background-color: rgba(16, 185, 129, 0.03);
+}
+
+.access-denied {
+    border-left: 6px solid var(--accent-red);
+    background-color: rgba(239, 68, 68, 0.03);
+}
+.return-btn {
+    background-color: transparent;
+    color: var(--text-light);
+    border: 2px solid var(--border-color);
+    margin-top: 1rem;
+}
+.return-btn:hover {
+    background-color: var(--border-color);
+    color: var(--text-dark);
+}

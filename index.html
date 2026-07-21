@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Age Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="dashboard-wrapper">
+        
+        
+        <header class="main-header">
+            <h1>Personalized Workspace</h1>
+            <p>Please enter your information to initialize your profile dashboard.</p>
+        </header>
+
+        
+        <section class="card-widget form-card">
+            <h2>Profile Setup</h2>
+            <form id="profileForm">
+                <div class="input-wrapper">
+                    <label for="profileName">Full Name</label>
+                    <input type="text" id="profileName" placeholder="e.g. Alex Smith" required>
+                </div>
+                
+                <div class="input-wrapper">
+                    <label for="profileAge">Age (Years)</label>
+                    <input type="number" id="profileAge" placeholder="e.g. 25" min="0" max="120" required>
+                </div>
+                
+                <button type="submit" id="saveProfileBtn">Generate Dashboard</button>
+            </form>
+        </section>
+
+        
+        <div id="dashboardResults" class="hidden-element">
+            
+           
+            <section class="card-widget alert-card">
+                <h2 id="Greeting"></h2>
+            </section>
+
+            
+            <section class="card-widget metrics-card">
+                <h3>Months lived</h3>
+                <p id="calculatedMonths"></p>
+            </section>
+
+            
+            <section class="card-widget security-card" id="gatekeeperModule">
+                <h3>Content Access Verification</h3>
+                <p id="gatekeeperMessage"></p>
+            </section>
+
+            
+            <section class="card-widget streaming-feed-card">
+                <h3>Daily Motivation</h3>
+                <div id="QuotesContainer"></div>
+            </section>
+            <button id="return-btn" class="return-btn">Return</button>
+
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
